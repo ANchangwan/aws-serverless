@@ -1,0 +1,26 @@
+plugins {
+    id 'java'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'com.amazonaws:aws-lambda-java-core:1.2.2'
+    implementation 'com.amazonaws:aws-lambda-java-events:3.11.0'
+
+    // AWS SDK BOM
+    implementation platform('software.amazon.awssdk:bom:2.21.29')
+
+    // S3
+    implementation 'software.amazon.awssdk:s3'
+
+    // jackson
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.16.1'
+
+    testImplementation 'junit:junit:4.13.2'
+}
+
+sourceCompatibility = 21
+targetCompatibility = 21
